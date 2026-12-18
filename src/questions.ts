@@ -1519,7 +1519,7 @@ export const baseQuestions: Question[] = [
   }
 ];
 
-export const QUIZ_SIZE = 20;
+export const QUIZ_SIZE = 50;
 
 function shuffle<T>(array: T[]): T[] {
   return [...array].sort(() => Math.random() - 0.5);
