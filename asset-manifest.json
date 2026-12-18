@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/meta-quiz/static/css/main.adba2d34.css",
-    "main.js": "/meta-quiz/static/js/main.44a81978.js",
+    "main.js": "/meta-quiz/static/js/main.a3857335.js",
     "static/js/453.9ff0b151.chunk.js": "/meta-quiz/static/js/453.9ff0b151.chunk.js",
     "index.html": "/meta-quiz/index.html",
     "main.adba2d34.css.map": "/meta-quiz/static/css/main.adba2d34.css.map",
-    "main.44a81978.js.map": "/meta-quiz/static/js/main.44a81978.js.map",
+    "main.a3857335.js.map": "/meta-quiz/static/js/main.a3857335.js.map",
     "453.9ff0b151.chunk.js.map": "/meta-quiz/static/js/453.9ff0b151.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.adba2d34.css",
-    "static/js/main.44a81978.js"
+    "static/js/main.a3857335.js"
   ]
 }
