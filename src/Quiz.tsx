@@ -170,8 +170,8 @@ export default function Quiz() {
                   </div>
                   <p className="result-question">{q.question}</p>
                   
-                  {!isCorrect && (
-                    <div className="answer-details">
+                  <div className="answer-details">
+                    {!isCorrect && (
                       <div className="your-answer">
                         <strong>Your answer:</strong>
                         {userAnswer.length === 0 ? (
@@ -184,16 +184,16 @@ export default function Quiz() {
                           </ul>
                         )}
                       </div>
-                      <div className="correct-answer">
-                        <strong>Correct answer:</strong>
-                        <ul>
-                          {q.correctAnswers.map(ans => (
-                            <li key={ans}>{ans}</li>
-                          ))}
-                        </ul>
-                      </div>
+                    )}
+                    <div className="correct-answer">
+                      <strong>Correct answer:</strong>
+                      <ul>
+                        {q.correctAnswers.map(ans => (
+                          <li key={ans}>{ans}</li>
+                        ))}
+                      </ul>
                     </div>
-                  )}
+                  </div>
                 </div>
               );
             })}

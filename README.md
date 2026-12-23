@@ -29,7 +29,7 @@ This practice exam simulates the Meta Technical Certification test environment a
 - **Performance by Topic**: Detailed breakdown showing your strengths and weaknesses
 - **Color-Coded Results**: Visual indicators for good (70%+), okay (50-69%), and needs work (<50%) performance
 - **Question Review**: See all questions with your answers and correct solutions
-- **Detailed Explanations**: For incorrect answers, view what you selected vs. the correct answer
+- **Correct Answers**: Shown for every question; for incorrect ones, also what you selected
 
 ### 💎 Modern UI/UX
 - Clean, professional design
@@ -227,7 +227,7 @@ To add new questions to the quiz, edit `src/questions.ts`:
    - Performance breakdown by topic
    - Visual progress bars for each topic
    - Detailed question-by-question review
-   - Shows correct answers for missed questions
+   - Shows the correct answer for every question, plus your answer on missed ones
    - "Restart Quiz" button
 
 ## 🎯 Best Practices for Taking the Quiz
