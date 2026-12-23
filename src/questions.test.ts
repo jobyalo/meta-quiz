@@ -1,3 +1,4 @@
+import { expect, test } from 'vitest';
 import { baseQuestions, getQuestionsWithShuffledOptions, QUIZ_SIZE } from './questions';
 
 test('question ids are unique', () => {

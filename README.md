@@ -43,7 +43,7 @@ This practice exam simulates the Meta Technical Certification test environment a
 ### Prerequisites
 
 Make sure you have the following installed:
-- [Node.js](https://nodejs.org/) (v14 or higher)
+- [Node.js](https://nodejs.org/) (v22.12+, v24 or v26+)
 - npm (comes with Node.js)
 
 ### Installation
@@ -66,7 +66,7 @@ Start the development server:
 npm start
 ```
 
-The application will open in your default browser at [http://localhost:3000](http://localhost:3000)
+The application will open in your default browser at [http://localhost:3000/meta-quiz/](http://localhost:3000/meta-quiz/)
 
 If it doesn't open automatically, navigate to the URL manually.
 
@@ -146,6 +146,8 @@ npm run deploy
 
 ```
 meta-quiz/
+├── index.html           # HTML entry page
+├── vite.config.ts       # Build and dev server config
 ├── public/              # Static files
 ├── src/
 │   ├── App.tsx         # Main app component
@@ -192,7 +194,8 @@ To add new questions to the quiz, edit `src/questions.ts`:
 - **React** (v18) - UI framework
 - **TypeScript** - Type-safe JavaScript
 - **CSS3** - Styling with gradients, flexbox, and grid
-- **Create React App** - Build tooling
+- **Vite** - Dev server and build tooling
+- **Vitest** - Tests
 
 ## 🎨 Key Components
 
